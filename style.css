@@ -35,3 +35,7 @@ h3{font-size:1.05rem;margin:0}
 .plain{padding-left:20px}
 footer{text-align:center;color:var(--mute);padding:48px 24px 32px;font-size:.9rem}
 @media(max-width:560px){nav{display:flex;flex-wrap:wrap;gap:4px 12px}nav a{margin:0}.top{padding:10px 16px}main{padding:0 16px}}
+.doc{text-align:right;margin:8px 0 0!important}
+.doc a{display:inline-block;font-size:.85rem;padding:3px 12px;border:1px solid var(--acc);border-radius:999px;text-decoration:none}
+.doc a:hover{background:var(--acc);color:var(--bg)}
+.plain li .doc-link{float:right;font-size:.85rem}
